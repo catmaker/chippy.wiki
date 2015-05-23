@@ -1,0 +1,52 @@
+##### Post Installation of Ubilinux
+
+    # dpkg-reconfigure tzdata
+
+
+###### Contents of /etc/network/interface for roaming
+    auto lo
+    iface lo inet loopback
+
+    # interfaces(5) file used by ifup(8) and ifdown(8)
+    auto lo
+    iface lo inet loopback
+
+    #auto usb0
+    iface usb0 inet static
+        address 192.168.8.15
+        netmask 255.255.255.0
+    
+    allow-hotplug wlan0
+    iface wlan0 inet manual
+        wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
+    
+    iface default inet dhcp
+
+    #iface home inet dhcp
+    #iface xpc-office inet dhcp
+    #iface hackerspace inet dhcp
+    #iface adnan-mobile inet dhcp
+
+###### Contents of /etc/wpa_supplicant/wpa_supplicant.conf for roaming
+    # http://www.debuntu.org/how-to-wifi-roaming-with-wpa-supplicant/
+
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+
+    network={
+        id_str="home"
+        ssid="LeglessSpider"
+        psk="TheXfiles"
+    }
+
+    network={
+        id_str="xpc-office"
+        ssid="hf-work-space"
+        psk="1234567890"
+    }
+
+    network={
+        id_str="hackerspace"
+        ssid="hackerspace.5G"
+        psk="0xta1l50up"
+    }
