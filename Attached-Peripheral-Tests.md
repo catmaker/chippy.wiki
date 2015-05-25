@@ -1,6 +1,11 @@
 ##### Some peripherals available and to be tested
 These tests to be performed are generally electrical-connectivity, electrical-integrity, either kernel-module-based device driver or userspace device driver. At the moment [2015-05-21], only basic software recognition of the attached hardware needs to be achieved. This is like, kind of my to-do list.
 
+###### LED Blink with GPIO12-PWM0
+An LED attached to GPIO GP12_PWM0 through an open-collector NPN transistor.
+Script way.
+libmraa way.
+
 ###### HMC5883
 
 ###### PCA9685
