@@ -9,7 +9,8 @@ A good tutorial is at http://www.sparkfun.com
 Notes of some unconscious ubuntu post-installation administration
 
 ###### Attached Peripheral Tests
-A table of available peripherals to be, or tested with the Edison
+A table of available peripherals to be, or tested with the Edison.
+[Attached peripheral tests](https://github.com/catmaker/chippy/wiki/Attached-Peripheral-Tests)
 
 ###### Audio Experiments
 Pollution, agression, tect strain.
