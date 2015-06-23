@@ -1,17 +1,17 @@
 ##### Post Installation of Ubilinux
 
-load ubilinux
-change root password
-change hostname
-change timezone, check date/time
-add connectivity, wifi
-apt-get update, upgrade
-add user, me. update .bashrc, .bash_aliases
-add and mount external SDcard
-install sudo, build-essentials, git, etc
-make install libmraa, upm
-test videodev
-test audio stuff
+load ubilinux  
+change root password  
+change hostname  
+change timezone, check date/time  
+add connectivity, wifi  
+apt-get update, upgrade  
+add user, me. update .bashrc, .bash_aliases  
+add and mount external SDcard  
+install sudo, build-essentials, git, etc  
+make install libmraa, upm  
+test videodev  
+test audio stuff  
 
 
     # dpkg-reconfigure tzdata
