@@ -18,6 +18,16 @@ move /usr/share to /home/share, and relink (to free up partition 1).
   # rm -rf share.orig [Ulp!]  
 ```
 add and mount external SDcard  
+```
+  # nano add /etc/fstab with
+    /dev/mmcblk1p1  /mnt/extp1      auto    defaults                        1  1
+    /dev/mmcblk1p2  /mnt/extp2      auto    defaults                        1  1
+    /dev/mmcblk1p3  /mnt/extp3      auto    defaults                        1  1
+  # mount /mnt/extp2
+  # mkdir /mnt/extp2/home/username
+  # ln -sf /mnt/extp2/home/username /home/username/sdcard
+
+
 install sudo, build-essentials, git, etc  
 apt-get install i2c-tools
 make install libmraa, upm  
