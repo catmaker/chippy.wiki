@@ -35,7 +35,7 @@ add and mount external SDcard
   # mkdir /mnt/extp2/home/username
   # ln -sf /mnt/extp2/home/username /home/username/sdcard
 
-
+add "IPQoS 0x00" into /etc/ssh/ssh_config, /etc/ssh/sshd_config  
 install sudo, build-essentials, git, etc  
 apt-get install i2c-tools
 make install libmraa, upm  
