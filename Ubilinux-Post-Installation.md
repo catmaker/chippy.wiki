@@ -7,6 +7,7 @@ change timezone, check date/time
 add connectivity, wifi  
 apt-get update, upgrade  
 add user, me. update .bashrc, .bash_aliases  
+move /usr/share to /home/share, and relink (to free up partition 1).  
 add and mount external SDcard  
 install sudo, build-essentials, git, etc  
 make install libmraa, upm  
