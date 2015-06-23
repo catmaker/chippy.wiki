@@ -8,6 +8,7 @@ add connectivity, wifi
 apt-get update, upgrade  
 add user, me. update .bashrc, .bash_aliases  
 move /usr/share to /home/share, and relink (to free up partition 1).  
+```
   # cd /usr  
   # cp -rp share /home  
   # mv share share.orig  
@@ -15,7 +16,7 @@ move /usr/share to /home/share, and relink (to free up partition 1).
   [reboot and check]  
   # cd /usr  
   # rm -rf share.orig [Ulp!]  
-
+```
 add and mount external SDcard  
 install sudo, build-essentials, git, etc  
 apt-get install i2c-tools
