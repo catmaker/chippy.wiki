@@ -4,6 +4,14 @@ load ubilinux
 change root password  
 change hostname  
 change timezone, check date/time  
+```
+  # dpkg-reconfigure tzdata
+```
+
+adjust locale
+```
+  # dpkg-reconfigure locales
+```
 add connectivity, wifi  
 apt-get update, upgrade  
 add user, me. update .bashrc, .bash_aliases  
