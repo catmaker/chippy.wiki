@@ -1,16 +1,17 @@
 ##### Post Installation of Ubilinux
 
-load ubilinux  
-change root password  
-change hostname  
-change locale,timezone, check date/time  
+* load ubilinux  
+* change root password  
+* change hostname  
+* change locale,timezone, check date/time  
 ```
   # dpkg-reconfigure tzdata
   # dpkg-reconfigure locales
 ```
-add connectivity, wifi  
-```
+* add connectivity, wifi  
+
 ###### Contents of /etc/network/interface for roaming
+```
     auto lo
     iface lo inet loopback
 
@@ -60,11 +61,11 @@ add connectivity, wifi
     }
 ```
 
-apt-get update, upgrade  
-add "IPQoS 0x00" into /etc/ssh/ssh_config, /etc/ssh/sshd_config  
-install sudo, build-essentials, git, etc  
-add user, me. update .bashrc, .bash_aliases  
-move /usr/share to /home/share, and relink (to free up partition 1).  
+* apt-get update, upgrade  
+* add "IPQoS 0x00" into /etc/ssh/ssh_config, /etc/ssh/sshd_config  
+* install sudo, build-essentials, git, etc  
+* add user, me. update .bashrc, .bash_aliases  
+* move /usr/share to /home/share, and relink (to free up partition 1).  
 ```
   # cd /usr  
   # cp -rp share /home  
@@ -74,7 +75,7 @@ move /usr/share to /home/share, and relink (to free up partition 1).
   # cd /usr  
   # rm -rf share.orig [Ulp!]  
 ```
-add and mount external SDcard  
+* add and mount external SDcard  
 ```
   # nano add /etc/fstab with
     /dev/mmcblk1p1  /mnt/extp1      auto    defaults                        1  1
@@ -85,14 +86,14 @@ add and mount external SDcard
   # ln -sf /mnt/extp2/home/username /home/username/sdcard
 ```
 
-install i2c-tools
+* install i2c-tools
 ```
   # apt-get install i2c-tools
   # usermod -aG i2c username
 ```
-make install libmraa, upm  
-test videodev  
-test audio stuff  
+* make install libmraa, upm  
+* test videodev  
+* test audio stuff  
 
 ##### Building OpenCV-3.0 with Intel IPP and TBB enabled
 https://software.intel.com/en-us/articles/opencv-300-beta-ipp-tbb-enabled-on-yocto-with-intel-edison  
