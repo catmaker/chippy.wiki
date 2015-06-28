@@ -98,3 +98,11 @@ test audio stuff
         ssid="hackerspace.5G"
         psk="0xta1l50up"
     }
+
+##### Building OpenCV-3.0 with Intel IPP and TBB enabled
+https://software.intel.com/en-us/articles/opencv-300-beta-ipp-tbb-enabled-on-yocto-with-intel-edison  
+https://help.ubuntu.com/community/OpenCV#Installation  
+
+###### Current effort 2015-06-28
+  # time cmake -D WITH_IPP=ON -D WITH_TBB=ON -D WITH_CUDA=OFF -D WITH_OPENCL=OFF -D BUILD_SHARED_LIBS=OFF -D BUILD_PERF_TESTS=OFF -D BUILD_TESTS=OFF .
+  # make -j2
