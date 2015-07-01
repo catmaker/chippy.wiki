@@ -93,7 +93,19 @@
 ```
 * make install libmraa, upm  
 * test videodev  
+
 * test audio stuff  
+
+##### Installing mjpg-streamer
+```
+apt-get install subversion libv4l-dev libjpeg8-dev imagemagick v4l-utils
+make USE_LIBV4L2=true clean all
+sudo make install
+```
+add to /etc/rc.local
+```
+/usr/local/bin/mjpg_streamer -i "/usr/local/lib/input_uvc.so -n -r 320x240 -f 15" -o "/usr/local/lib//output_http.so -n -p 8081 -w /usr/local/www" &
+```
 
 ##### Building OpenCV-3.0 with Intel IPP and TBB enabled
 https://software.intel.com/en-us/articles/opencv-300-beta-ipp-tbb-enabled-on-yocto-with-intel-edison  
