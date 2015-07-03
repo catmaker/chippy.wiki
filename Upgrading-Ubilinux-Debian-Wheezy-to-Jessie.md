@@ -1,6 +1,33 @@
 Ubilinux from Emutexlabs isn't really Ubuntu -- It is Debian Wheezy Version 7.x
 
-After updating from Wheezy to Jessie, it left some bootloader u-boot artefacts.
+Start from Ubilinux fresh. Don't install ANY packages yet -- Mai Kay Kiang.  
+passwd root  
+**Get wifi working reliably.**  
+apt-get update  
+apt-get upgrade  
+apt-get dist-upgrade  
+cp /etc/apt/sources.list /etc/apt/sources.list.wheezy  
+sed -i 's/wheezy/jessie/g' /etc/apt/sources.list  
+**check** and **comment** out in /etc/apt/sources.list  
+    #deb http://ubilinux.org/edison jessie main  
+apt-get update  
+apt-get upgrade  
+apt-get dist-upgrade  
+**reboot**  
+dpkg-reconfigure tzdata  
+dpkg-reconfigure locales  
+* apt-get installs [I need MD tables here, really]  
+  sudo  
+  x11-apps xjed  
+  libv4l-dev i2c-tools  
+  git subversion build-essential cmake  
+  gcc-arm-none-eabi lpc21k  
+
+BAD things happen when _apt-get_ command is executed and space on rootfs runs out. So some tweaking of partition management is required. Some directories of rootfs could be moved /home partition, to maximise space for the former.  
+* /usr/share  
+* /var/cache  
+  
+###### After updating from Wheezy to Jessie, it left some bootloader u-boot artefacts.
 ```
 boot > printenv
 boot_target_cmd=run do_flash_os;run do_probe_dfu;run do_compute_target;run mmc-bootargs;run load_kernel;zboot ${loadaddr}
