@@ -18,7 +18,7 @@ dpkg-reconfigure tzdata
 dpkg-reconfigure locales  
 * apt-get installs [I need MD tables here, really]  
   sudo  
-  x11-apps xjed  
+  x11-apps xjed screen  
   libv4l-dev i2c-tools  
   git subversion build-essential cmake  
   gcc-arm-none-eabi lpc21k  
