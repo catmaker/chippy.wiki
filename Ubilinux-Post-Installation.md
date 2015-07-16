@@ -12,28 +12,27 @@
 
 ###### Contents of /etc/network/interface for roaming
 ```
-    auto lo
-    iface lo inet loopback
+# interfaces(5) file used by ifup(8) and ifdown(8)
 
-    # interfaces(5) file used by ifup(8) and ifdown(8)
-    auto lo
-    iface lo inet loopback
+allow-hotplug lo
+iface lo inet loopback
 
-    #auto usb0
-    iface usb0 inet static
-        address 192.168.8.15
-        netmask 255.255.255.0
-    
-    allow-hotplug wlan0
-    iface wlan0 inet manual
-        wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
-    
-    iface default inet dhcp
+auto wlan0
+allow-hotplug wlan0
+iface wlan0 inet manual
+   wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 
-    #iface home inet dhcp
-    #iface xpc-office inet dhcp
-    #iface hackerspace inet dhcp
-    #iface adnan-mobile inet dhcp
+iface default inet dhcp
+#iface home inet dhcp
+#iface xpc-office inet dhcp
+#iface hackerspace inet dhcp
+#iface adnan-mobile inet dhcp
+
+#auto usb0
+iface usb0 inet static
+   address 192.168.8.15
+   netmask 255.255.255.0
+
 ```
 ###### Contents of /etc/wpa_supplicant/wpa_supplicant.conf for roaming
 ```
