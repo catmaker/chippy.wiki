@@ -32,8 +32,8 @@ iface default inet dhcp
 iface usb0 inet static
    address 192.168.8.15
    netmask 255.255.255.0
-
 ```
+
 ###### Contents of /etc/wpa_supplicant/wpa_supplicant.conf for roaming
 ```
     # http://www.debuntu.org/how-to-wifi-roaming-with-wpa-supplicant/
