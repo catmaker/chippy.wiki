@@ -36,28 +36,34 @@ iface usb0 inet static
 
 ###### Contents of /etc/wpa_supplicant/wpa_supplicant.conf for roaming
 ```
-    # http://www.debuntu.org/how-to-wifi-roaming-with-wpa-supplicant/
+# http://www.debuntu.org/how-to-wifi-roaming-with-wpa-supplicant/
 
-    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-    update_config=1
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
 
-    network={
-        id_str="home"
-        ssid="LeglessSpider"
-        psk="TheXfiles"
-    }
-
-    network={
-        id_str="xpc-office"
-        ssid="hf-work-space"
-        psk="1234567890"
-    }
-
-    network={
+network={
         id_str="hackerspace"
         ssid="hackerspace.5G"
         psk="0xta1l50up"
-    }
+}
+
+network={
+        id_str="home"
+        ssid="LeglessSpider"
+        psk=2845f6b6cca7e7051766729a65325a7c609a40659593caa2d147c40c10c4ca38
+}
+
+network={
+        id_str="xpc-office"
+        ssid="xpc-office"
+        psk=e8d7ba1c2d34f0141b3c52c9e220c8a125c259e9c106d7f3f02d50d659477f3c
+}
+
+network={
+        id_str="cat-mobile"
+        ssid="catdevice"
+        psk=32fb2fd0aee3d41097011b0641ea6e5395c7d817e7f0c66b77a190980a253b0e
+}
 ```
 
 * apt-get update, upgrade  
@@ -91,6 +97,8 @@ iface usb0 inet static
   # usermod -aG i2c username
 ```
 * make install libmraa, upm  
+http://iotdk.intel.com/docs/master/mraa/building.html
+
 * test videodev  
 
 * test audio stuff  
