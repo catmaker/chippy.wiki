@@ -3,10 +3,10 @@
 * load ubilinux  
 * change root password  
 * change hostname  
-* change locale,timezone, check date/time  
+* change locale, timezone, check date/time  
 ```
-  # dpkg-reconfigure tzdata
-  # dpkg-reconfigure locales
+# dpkg-reconfigure locales
+# dpkg-reconfigure tzdata
 ```
 * add connectivity, wifi  
 
@@ -23,10 +23,10 @@ iface wlan0 inet manual
    wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 
 iface default inet dhcp
+#iface hackerspace inet dhcp
 #iface home inet dhcp
 #iface xpc-office inet dhcp
-#iface hackerspace inet dhcp
-#iface adnan-mobile inet dhcp
+#iface cat-mobile inet dhcp
 
 #auto usb0
 iface usb0 inet static
