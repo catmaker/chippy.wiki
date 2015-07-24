@@ -27,6 +27,24 @@ BAD things happen when _apt-get_ command is executed and space on rootfs runs ou
 * /usr/share  
 * /var/cache  
   
+###### debian mirror site Australia is good
+```
+deb http://ftp.au.debian.org/debian jessie main contrib non-free
+#deb-src http://http.debian.net/debian jessie main contrib non-free
+
+deb http://ftp.au.debian.org/debian jessie-updates main contrib non-free
+#deb-src http://http.debian.net/debian jessie-updates main contrib non-free
+
+deb http://security.debian.org/ jessie/updates main contrib non-free
+#deb-src http://security.debian.org/ jessie/updates main contrib non-free
+
+#deb http://ubilinux.org/edison wheezy main
+
+deb http://ftp.au.debian.org/debian jessie-backports main
+```
+
+
+
 ###### After updating from Wheezy to Jessie, it left some bootloader u-boot artefacts.
 ```
 boot > printenv
