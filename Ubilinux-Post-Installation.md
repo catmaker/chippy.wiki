@@ -37,28 +37,23 @@ iface usb0 inet static
 ###### Contents of /etc/wpa_supplicant/wpa_supplicant.conf for roaming
 ```
 # http://www.debuntu.org/how-to-wifi-roaming-with-wpa-supplicant/
-
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
-
 network={
         id_str="hackerspace"
         ssid="hackerspace.5G"
         psk="0xta1l50up"
 }
-
 network={
         id_str="home"
         ssid="LeglessSpider"
         psk=2845f6b6cca7e7051766729a65325a7c609a40659593caa2d147c40c10c4ca38
 }
-
 network={
         id_str="xpc-office"
-        ssid="xpc-office"
-        psk=e8d7ba1c2d34f0141b3c52c9e220c8a125c259e9c106d7f3f02d50d659477f3c
+        ssid="hf-work-space"
+        psk=68c381112c9ac2a4c38c2546fea556979ca91ef7f54e9aba72213ee9f2f6eae9
 }
-
 network={
         id_str="cat-mobile"
         ssid="catdevice"
