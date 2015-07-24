@@ -13,10 +13,10 @@ A table of available peripherals to be, or tested with the Edison.
 [Attached peripheral tests](https://github.com/catmaker/chippy/wiki/Attached-Peripheral-Tests)
 
 ##### Audio Experiments
-Pollution, agression, tect strain, beamforming.
+Pollution, noise-agression, strain gauge, beamforming.
 
 ##### Video Experiments
-License plates, spectro, micro.
+License plates, spectrograms, remote microscopy.
 
 ##### Current Usage
 |   | hostname   | location    | distribution  |---|
