@@ -26,7 +26,17 @@ dpkg-reconfigure locales
 BAD things happen when _apt-get_ command is executed and space on rootfs runs out. So some tweaking of partition management is required. Some directories of rootfs could be moved /home partition, to maximise space for the former.  
 * /usr/share  
 * /var/cache  
-  
+* move /usr/share to /home/share, and relink (to free up partition 1).  
+```
+  # cd /usr  
+  # cp -rp share /home  
+  # mv share share.orig  
+  # ln -sf /home/share  
+  [reboot and check]  
+  # cd /usr  
+  # rm -rf share.orig [Ulp!]  
+```
+
 ###### debian mirror site Australia is good
 ```
 deb http://ftp.au.debian.org/debian jessie main contrib non-free
