@@ -1,6 +1,5 @@
 ###### Ubilinux Install and Upgrade Immediately to Jessie
-Ubilinux from Emutexlabs isn't really Ubuntu -- It is Debian Wheezy Version 7.x
-
+Ubilinux from Emutexlabs isn't really Ubuntu -- It is Debian Wheezy Version 7.x  
 Start from Ubilinux fresh. Don't install ANY packages yet -- "Mai Kay Kiang" [singlish].  
 
 passwd root  
