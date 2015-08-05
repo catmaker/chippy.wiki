@@ -61,6 +61,15 @@ network={
 }
 ```
 
+###### Fix: In  /etc/avahi/avahi-daemon.conf, add
+```
+allow-interfaces=wlan0,eth0
+```
+
+###### Fix: In  /etc/ssh/ssh_config, /etc/ssh/sshd_config, add
+```
+IPQoS 0x00
+```  
 * apt-get update, upgrade  
 * add "IPQoS 0x00" into /etc/ssh/ssh_config, /etc/ssh/sshd_config  
 * install sudo, build-essentials, git, etc  
