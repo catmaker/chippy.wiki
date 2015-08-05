@@ -4,6 +4,10 @@ Start from Ubilinux fresh. Don't install ANY packages yet -- "Mai Kay Kiang" [si
 
 passwd root  
 (Get wifi working reliably)  
+###### Fix: In  /etc/avahi/avahi-daemon.conf, add
+```
+allow-interfaces=wlan0,eth0
+```
 apt-get update  
 apt-get upgrade  
 apt-get dist-upgrade  
