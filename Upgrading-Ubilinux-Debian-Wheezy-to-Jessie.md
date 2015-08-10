@@ -93,7 +93,7 @@ dpkg-reconfigure locales
 * apt-get installs [I need MD tables here, really]  
   sudo  
   x11-apps xjed screen  
-  alsa-utils mpg123 espeak  
+  alsa-utils mpg123 espeak libsndfile1-dev  portaudio19-dev  
   libv4l-dev  
   i2c-tools  
   git subversion build-essential cmake  
