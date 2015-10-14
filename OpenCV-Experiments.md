@@ -1,4 +1,5 @@
-On Intel Edison running debian jessie:
+On Intel Edison running debian jessie, this experiment is an exercise to run an OpenCV applcation and put its output to a web browser as an MJPEG stream. Following the instructions from https://ariandy1.wordpress.com/2013/04/07/streaming-opencv-output-through-httpnetwork-with-mjpeg/
+
 mjpg_streamer built
 
 apt-get install libcv-dev libopencv-photo-dev libopencv-contrib-dev
