@@ -5,6 +5,10 @@ mjpg_streamer built
 Using stock installation from debian-jessie, the OpenCV version is 2.4.0
 
 apt-get install libcv-dev libopencv-photo-dev libopencv-contrib-dev
+
+The opencv supplemental information for pkg-config and compilation for the above apt-get installation was missing, so this was corrected following instructions from
+http://stackoverflow.com/questions/15320267/package-opencv-was-not-found-in-the-pkg-config-search-path
+
 git clone https://github.com/ariandyy/bgsubtract.git
 cd bgsubtract/
 make bgsubtract2
