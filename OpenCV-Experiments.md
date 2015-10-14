@@ -2,6 +2,8 @@ On Intel Edison running debian jessie, this experiment is an exercise to run an 
 
 mjpg_streamer built
 
+Using stock installation from debian-jessie, the OpenCV version is 2.4.0
+
 apt-get install libcv-dev libopencv-photo-dev libopencv-contrib-dev
 git clone https://github.com/ariandyy/bgsubtract.git
 cd bgsubtract/
