@@ -121,6 +121,15 @@ Reference:
 https://github.com/meinside/rpi-mjpg-streamer  
 https://gist.github.com/foosel/8185988  
 
+##### Installing nodejs
+```
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+Reference:  
+https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions  
+
 ##### Building OpenCV-3.0 with Intel IPP and TBB enabled
 https://software.intel.com/en-us/articles/opencv-300-beta-ipp-tbb-enabled-on-yocto-with-intel-edison  
 https://help.ubuntu.com/community/OpenCV#Installation  
