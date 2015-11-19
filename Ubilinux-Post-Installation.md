@@ -122,6 +122,11 @@ https://github.com/meinside/rpi-mjpg-streamer
 https://gist.github.com/foosel/8185988  
 
 ##### Installing nodejs
+Remove old one first
+```
+apt-get remove nodejs
+```
+Install using debian package manager
 ```
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
